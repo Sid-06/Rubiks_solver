@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# ignore regenerated tables if user reruns generate
+tables/*.pkl
+!tables/corner_orientation.pkl
+!tables/edge_orientation.pkl
+!tables/ud_slice.pkl
